@@ -1,0 +1,6 @@
+{
+  "name": "VibeSync",
+  "description": "YouTube Music styled player with offline caching, AI-powered personalized recommendations, dark theme, and dual platform transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
